@@ -1,0 +1,1988 @@
+[
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 1,
+  "invoice": {
+   "customer": "Vins et alcools Chevalier",
+   "date": "2016-08-06",
+   "order": "10274",
+   "total": "538.60",
+   "lines": [
+    {
+     "product": "Flotemysost",
+     "quantity": "20",
+     "price": "17.20",
+     "total": "344.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "7",
+     "price": "27.80",
+     "total": "194.60"
+    }
+   ],
+   "number": "INV-4100"
+  },
+  "po": {
+   "order": "10274",
+   "lines": [
+    {
+     "product": "Flotemysost",
+     "quantity": "20",
+     "price": "17.20",
+     "total": "344.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "7",
+     "price": "27.80",
+     "total": "194.60"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10274",
+   "lines": [
+    {
+     "product": "Flotemysost",
+     "quantity": "20",
+     "price": "17.20",
+     "total": "344.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "7",
+     "price": "27.80",
+     "total": "194.60"
+    }
+   ]
+  },
+  "id": "case_01"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_total",
+  "note": "Queso Manchego La Pastora: line total is 10.00 too high",
+  "style": 0,
+  "invoice": {
+   "customer": "Wartian Herkku",
+   "date": "2016-07-26",
+   "order": "10266",
+   "total": "374.80",
+   "lines": [
+    {
+     "product": "Queso Manchego La Pastora",
+     "quantity": "12",
+     "price": "30.40",
+     "total": "374.80"
+    }
+   ],
+   "number": "INV-4107"
+  },
+  "po": {
+   "order": "10266",
+   "lines": [
+    {
+     "product": "Queso Manchego La Pastora",
+     "quantity": "12",
+     "price": "30.40",
+     "total": "364.80"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10266",
+   "lines": [
+    {
+     "product": "Queso Manchego La Pastora",
+     "quantity": "12",
+     "price": "30.40",
+     "total": "364.80"
+    }
+   ]
+  },
+  "id": "case_02"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_quantity",
+  "note": "Jack's New England Clam Chowder: billed 11, shipped 10",
+  "style": 0,
+  "invoice": {
+   "customer": "Rattlesnake Canyon Grocery",
+   "date": "2016-09-27",
+   "order": "10316",
+   "total": "2842.70",
+   "lines": [
+    {
+     "product": "Jack's New England Clam Chowder",
+     "quantity": "11",
+     "price": "7.70",
+     "total": "84.70"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "70",
+     "price": "39.40",
+     "total": "2758.00"
+    }
+   ],
+   "number": "INV-4114"
+  },
+  "po": {
+   "order": "10316",
+   "lines": [
+    {
+     "product": "Jack's New England Clam Chowder",
+     "quantity": "10",
+     "price": "7.70",
+     "total": "77.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "70",
+     "price": "39.40",
+     "total": "2758.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10316",
+   "lines": [
+    {
+     "product": "Jack's New England Clam Chowder",
+     "quantity": "10",
+     "price": "7.70",
+     "total": "77.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "70",
+     "price": "39.40",
+     "total": "2758.00"
+    }
+   ]
+  },
+  "id": "case_03"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 2,
+  "invoice": {
+   "customer": "Lonesome Pine Restaurant",
+   "date": "2016-09-17",
+   "order": "10307",
+   "total": "424.00",
+   "lines": [
+    {
+     "product": "Tarte au sucre",
+     "quantity": "10",
+     "price": "39.40",
+     "total": "394.00"
+    },
+    {
+     "product": "Scottish Longbreads",
+     "quantity": "3",
+     "price": "10.00",
+     "total": "30.00"
+    }
+   ],
+   "number": "INV-4121"
+  },
+  "po": {
+   "order": "10307",
+   "lines": [
+    {
+     "product": "Tarte au sucre",
+     "quantity": "10",
+     "price": "39.40",
+     "total": "394.00"
+    },
+    {
+     "product": "Scottish Longbreads",
+     "quantity": "3",
+     "price": "10.00",
+     "total": "30.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10307",
+   "lines": [
+    {
+     "product": "Tarte au sucre",
+     "quantity": "10",
+     "price": "39.40",
+     "total": "394.00"
+    },
+    {
+     "product": "Scottish Longbreads",
+     "quantity": "3",
+     "price": "10.00",
+     "total": "30.00"
+    }
+   ]
+  },
+  "id": "case_04"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_quantity",
+  "note": "Geitost: billed 34, shipped 24",
+  "style": 2,
+  "invoice": {
+   "customer": "Split Rail Beer & Ale",
+   "date": "2016-08-01",
+   "order": "10271",
+   "total": "68.00",
+   "lines": [
+    {
+     "product": "Geitost",
+     "quantity": "34",
+     "price": "2.00",
+     "total": "68.00"
+    }
+   ],
+   "number": "INV-4128"
+  },
+  "po": {
+   "order": "10271",
+   "lines": [
+    {
+     "product": "Geitost",
+     "quantity": "24",
+     "price": "2.00",
+     "total": "48.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10271",
+   "lines": [
+    {
+     "product": "Geitost",
+     "quantity": "24",
+     "price": "2.00",
+     "total": "48.00"
+    }
+   ]
+  },
+  "id": "case_05"
+ },
+ {
+  "verdict": "ask_person",
+  "problem": "unclear",
+  "note": "Invoice total is missing",
+  "style": 2,
+  "invoice": {
+   "customer": "Ana Trujillo Emparedados y helados",
+   "date": "2016-09-18",
+   "order": "10308",
+   "total": null,
+   "lines": [
+    {
+     "product": "Gudbrandsdalsost",
+     "quantity": "1",
+     "price": "28.80",
+     "total": "28.80"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "5",
+     "price": "12.00",
+     "total": "60.00"
+    }
+   ],
+   "number": "INV-4135"
+  },
+  "po": {
+   "order": "10308",
+   "lines": [
+    {
+     "product": "Gudbrandsdalsost",
+     "quantity": "1",
+     "price": "28.80",
+     "total": "28.80"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "5",
+     "price": "12.00",
+     "total": "60.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10308",
+   "lines": [
+    {
+     "product": "Gudbrandsdalsost",
+     "quantity": "1",
+     "price": "28.80",
+     "total": "28.80"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "5",
+     "price": "12.00",
+     "total": "60.00"
+    }
+   ]
+  },
+  "id": "case_06"
+ },
+ {
+  "verdict": "problem",
+  "problem": "item_not_ordered",
+  "note": "Sasquatch Ale: not on the purchase order",
+  "style": 2,
+  "invoice": {
+   "customer": "LILA-Supermercado",
+   "date": "2016-09-03",
+   "order": "10296",
+   "total": "1274.60",
+   "lines": [
+    {
+     "product": "Queso Cabrales",
+     "quantity": "12",
+     "price": "16.80",
+     "total": "201.60"
+    },
+    {
+     "product": "Pavlova",
+     "quantity": "30",
+     "price": "13.90",
+     "total": "417.00"
+    },
+    {
+     "product": "Gudbrandsdalsost",
+     "quantity": "15",
+     "price": "28.80",
+     "total": "432.00"
+    },
+    {
+     "product": "Sasquatch Ale",
+     "quantity": "20",
+     "price": "11.20",
+     "total": "224.00"
+    }
+   ],
+   "number": "INV-4142"
+  },
+  "po": {
+   "order": "10296",
+   "lines": [
+    {
+     "product": "Queso Cabrales",
+     "quantity": "12",
+     "price": "16.80",
+     "total": "201.60"
+    },
+    {
+     "product": "Pavlova",
+     "quantity": "30",
+     "price": "13.90",
+     "total": "417.00"
+    },
+    {
+     "product": "Gudbrandsdalsost",
+     "quantity": "15",
+     "price": "28.80",
+     "total": "432.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10296",
+   "lines": [
+    {
+     "product": "Queso Cabrales",
+     "quantity": "12",
+     "price": "16.80",
+     "total": "201.60"
+    },
+    {
+     "product": "Pavlova",
+     "quantity": "30",
+     "price": "13.90",
+     "total": "417.00"
+    },
+    {
+     "product": "Gudbrandsdalsost",
+     "quantity": "15",
+     "price": "28.80",
+     "total": "432.00"
+    }
+   ]
+  },
+  "id": "case_07"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches (lines are in a different order)",
+  "style": 1,
+  "invoice": {
+   "customer": "Rattlesnake Canyon Grocery",
+   "date": "2016-08-02",
+   "order": "10272",
+   "total": "1456.00",
+   "lines": [
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "24",
+     "price": "27.80",
+     "total": "667.20"
+    },
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "40",
+     "price": "10.00",
+     "total": "400.00"
+    },
+    {
+     "product": "Sir Rodney's Marmalade",
+     "quantity": "6",
+     "price": "64.80",
+     "total": "388.80"
+    }
+   ],
+   "number": "INV-4149"
+  },
+  "po": {
+   "order": "10272",
+   "lines": [
+    {
+     "product": "Sir Rodney's Marmalade",
+     "quantity": "6",
+     "price": "64.80",
+     "total": "388.80"
+    },
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "40",
+     "price": "10.00",
+     "total": "400.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "24",
+     "price": "27.80",
+     "total": "667.20"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10272",
+   "lines": [
+    {
+     "product": "Sir Rodney's Marmalade",
+     "quantity": "6",
+     "price": "64.80",
+     "total": "388.80"
+    },
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "40",
+     "price": "10.00",
+     "total": "400.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "24",
+     "price": "27.80",
+     "total": "667.20"
+    }
+   ]
+  },
+  "id": "case_08"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_price",
+  "note": "Gnocchi di nonna Alice: ordered at 30.40, billed at 30.50",
+  "style": 0,
+  "invoice": {
+   "customer": "Vins et alcools Chevalier",
+   "date": "2016-09-02",
+   "order": "10295",
+   "total": "122.00",
+   "lines": [
+    {
+     "product": "Gnocchi di nonna Alice",
+     "quantity": "4",
+     "price": "30.50",
+     "total": "122.00"
+    }
+   ],
+   "number": "INV-4156"
+  },
+  "po": {
+   "order": "10295",
+   "lines": [
+    {
+     "product": "Gnocchi di nonna Alice",
+     "quantity": "4",
+     "price": "30.40",
+     "total": "121.60"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10295",
+   "lines": [
+    {
+     "product": "Gnocchi di nonna Alice",
+     "quantity": "4",
+     "price": "30.40",
+     "total": "121.60"
+    }
+   ]
+  },
+  "id": "case_09"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_quantity",
+  "note": "Alice Mutton: billed 17, shipped 15",
+  "style": 1,
+  "invoice": {
+   "customer": "Lehmanns Marktstand",
+   "date": "2016-08-13",
+   "order": "10279",
+   "total": "530.40",
+   "lines": [
+    {
+     "product": "Alice Mutton",
+     "quantity": "17",
+     "price": "31.20",
+     "total": "530.40"
+    }
+   ],
+   "number": "INV-4163"
+  },
+  "po": {
+   "order": "10279",
+   "lines": [
+    {
+     "product": "Alice Mutton",
+     "quantity": "15",
+     "price": "31.20",
+     "total": "468.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10279",
+   "lines": [
+    {
+     "product": "Alice Mutton",
+     "quantity": "15",
+     "price": "31.20",
+     "total": "468.00"
+    }
+   ]
+  },
+  "id": "case_10"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 0,
+  "invoice": {
+   "customer": "Centro comercial Moctezuma",
+   "date": "2016-07-18",
+   "order": "10259",
+   "total": "100.80",
+   "lines": [
+    {
+     "product": "Sir Rodney's Scones",
+     "quantity": "10",
+     "price": "8.00",
+     "total": "80.00"
+    },
+    {
+     "product": "Gravad lax",
+     "quantity": "1",
+     "price": "20.80",
+     "total": "20.80"
+    }
+   ],
+   "number": "INV-4170"
+  },
+  "po": {
+   "order": "10259",
+   "lines": [
+    {
+     "product": "Sir Rodney's Scones",
+     "quantity": "10",
+     "price": "8.00",
+     "total": "80.00"
+    },
+    {
+     "product": "Gravad lax",
+     "quantity": "1",
+     "price": "20.80",
+     "total": "20.80"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10259",
+   "lines": [
+    {
+     "product": "Sir Rodney's Scones",
+     "quantity": "10",
+     "price": "8.00",
+     "total": "80.00"
+    },
+    {
+     "product": "Gravad lax",
+     "quantity": "1",
+     "price": "20.80",
+     "total": "20.80"
+    }
+   ]
+  },
+  "id": "case_11"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_total",
+  "note": "Lines add up to 516.80, invoice says 517.30",
+  "style": 1,
+  "invoice": {
+   "customer": "Island Trading",
+   "date": "2016-09-26",
+   "order": "10315",
+   "total": "517.30",
+   "lines": [
+    {
+     "product": "Sasquatch Ale",
+     "quantity": "14",
+     "price": "11.20",
+     "total": "156.80"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "30",
+     "price": "12.00",
+     "total": "360.00"
+    }
+   ],
+   "number": "INV-4177"
+  },
+  "po": {
+   "order": "10315",
+   "lines": [
+    {
+     "product": "Sasquatch Ale",
+     "quantity": "14",
+     "price": "11.20",
+     "total": "156.80"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "30",
+     "price": "12.00",
+     "total": "360.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10315",
+   "lines": [
+    {
+     "product": "Sasquatch Ale",
+     "quantity": "14",
+     "price": "11.20",
+     "total": "156.80"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "30",
+     "price": "12.00",
+     "total": "360.00"
+    }
+   ]
+  },
+  "id": "case_12"
+ },
+ {
+  "verdict": "problem",
+  "problem": "repeated_invoice",
+  "note": "Same bill as INV-4100",
+  "style": 0,
+  "invoice": {
+   "customer": "Vins et alcools Chevalier",
+   "date": "2016-08-06",
+   "order": "10274",
+   "total": "538.60",
+   "lines": [
+    {
+     "product": "Flotemysost",
+     "quantity": "20",
+     "price": "17.20",
+     "total": "344.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "7",
+     "price": "27.80",
+     "total": "194.60"
+    }
+   ],
+   "number": "INV-4100"
+  },
+  "po": {
+   "order": "10274",
+   "lines": [
+    {
+     "product": "Flotemysost",
+     "quantity": "20",
+     "price": "17.20",
+     "total": "344.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "7",
+     "price": "27.80",
+     "total": "194.60"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10274",
+   "lines": [
+    {
+     "product": "Flotemysost",
+     "quantity": "20",
+     "price": "17.20",
+     "total": "344.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "7",
+     "price": "27.80",
+     "total": "194.60"
+    }
+   ]
+  },
+  "id": "case_13"
+ },
+ {
+  "verdict": "problem",
+  "problem": "repeated_invoice",
+  "note": "Same bill as INV-4121",
+  "style": 1,
+  "invoice": {
+   "customer": "Lonesome Pine Restaurant",
+   "date": "2016-09-17",
+   "order": "10307",
+   "total": "424.00",
+   "lines": [
+    {
+     "product": "Tarte au sucre",
+     "quantity": "10",
+     "price": "39.40",
+     "total": "394.00"
+    },
+    {
+     "product": "Scottish Longbreads",
+     "quantity": "3",
+     "price": "10.00",
+     "total": "30.00"
+    }
+   ],
+   "number": "INV-4121"
+  },
+  "po": {
+   "order": "10307",
+   "lines": [
+    {
+     "product": "Tarte au sucre",
+     "quantity": "10",
+     "price": "39.40",
+     "total": "394.00"
+    },
+    {
+     "product": "Scottish Longbreads",
+     "quantity": "3",
+     "price": "10.00",
+     "total": "30.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10307",
+   "lines": [
+    {
+     "product": "Tarte au sucre",
+     "quantity": "10",
+     "price": "39.40",
+     "total": "394.00"
+    },
+    {
+     "product": "Scottish Longbreads",
+     "quantity": "3",
+     "price": "10.00",
+     "total": "30.00"
+    }
+   ]
+  },
+  "id": "case_14"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 1,
+  "invoice": {
+   "customer": "Lonesome Pine Restaurant",
+   "date": "2016-09-30",
+   "order": "10317",
+   "total": "288.00",
+   "lines": [
+    {
+     "product": "Chai",
+     "quantity": "20",
+     "price": "14.40",
+     "total": "288.00"
+    }
+   ],
+   "number": "INV-4184"
+  },
+  "po": {
+   "order": "10317",
+   "lines": [
+    {
+     "product": "Chai",
+     "quantity": "20",
+     "price": "14.40",
+     "total": "288.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10317",
+   "lines": [
+    {
+     "product": "Chai",
+     "quantity": "20",
+     "price": "14.40",
+     "total": "288.00"
+    }
+   ]
+  },
+  "id": "case_15"
+ },
+ {
+  "verdict": "problem",
+  "problem": "repeated_invoice",
+  "note": "Same bill as INV-4149",
+  "style": 2,
+  "invoice": {
+   "customer": "Rattlesnake Canyon Grocery",
+   "date": "2016-08-02",
+   "order": "10272",
+   "total": "1456.00",
+   "lines": [
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "24",
+     "price": "27.80",
+     "total": "667.20"
+    },
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "40",
+     "price": "10.00",
+     "total": "400.00"
+    },
+    {
+     "product": "Sir Rodney's Marmalade",
+     "quantity": "6",
+     "price": "64.80",
+     "total": "388.80"
+    }
+   ],
+   "number": "INV-4149-A"
+  },
+  "po": {
+   "order": "10272",
+   "lines": [
+    {
+     "product": "Sir Rodney's Marmalade",
+     "quantity": "6",
+     "price": "64.80",
+     "total": "388.80"
+    },
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "40",
+     "price": "10.00",
+     "total": "400.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "24",
+     "price": "27.80",
+     "total": "667.20"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10272",
+   "lines": [
+    {
+     "product": "Sir Rodney's Marmalade",
+     "quantity": "6",
+     "price": "64.80",
+     "total": "388.80"
+    },
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "40",
+     "price": "10.00",
+     "total": "400.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "24",
+     "price": "27.80",
+     "total": "667.20"
+    }
+   ]
+  },
+  "id": "case_16"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_price",
+  "note": "Tarte au sucre: ordered at 39.40, billed at 40.40",
+  "style": 1,
+  "invoice": {
+   "customer": "Rattlesnake Canyon Grocery",
+   "date": "2016-09-25",
+   "order": "10314",
+   "total": "2352.00",
+   "lines": [
+    {
+     "product": "Mascarpone Fabioli",
+     "quantity": "40",
+     "price": "25.60",
+     "total": "1024.00"
+    },
+    {
+     "product": "Escargots de Bourgogne",
+     "quantity": "30",
+     "price": "10.60",
+     "total": "318.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "25",
+     "price": "40.40",
+     "total": "1010.00"
+    }
+   ],
+   "number": "INV-4191"
+  },
+  "po": {
+   "order": "10314",
+   "lines": [
+    {
+     "product": "Mascarpone Fabioli",
+     "quantity": "40",
+     "price": "25.60",
+     "total": "1024.00"
+    },
+    {
+     "product": "Escargots de Bourgogne",
+     "quantity": "30",
+     "price": "10.60",
+     "total": "318.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "25",
+     "price": "39.40",
+     "total": "985.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10314",
+   "lines": [
+    {
+     "product": "Mascarpone Fabioli",
+     "quantity": "40",
+     "price": "25.60",
+     "total": "1024.00"
+    },
+    {
+     "product": "Escargots de Bourgogne",
+     "quantity": "30",
+     "price": "10.60",
+     "total": "318.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "25",
+     "price": "39.40",
+     "total": "985.00"
+    }
+   ]
+  },
+  "id": "case_17"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 2,
+  "invoice": {
+   "customer": "Tortuga Restaurante",
+   "date": "2016-09-12",
+   "order": "10304",
+   "total": "954.40",
+   "lines": [
+    {
+     "product": "Maxilaku",
+     "quantity": "30",
+     "price": "16.00",
+     "total": "480.00"
+    },
+    {
+     "product": "Raclette Courdavault",
+     "quantity": "10",
+     "price": "44.00",
+     "total": "440.00"
+    },
+    {
+     "product": "Flotemysost",
+     "quantity": "2",
+     "price": "17.20",
+     "total": "34.40"
+    }
+   ],
+   "number": "INV-4198"
+  },
+  "po": {
+   "order": "10304",
+   "lines": [
+    {
+     "product": "Maxilaku",
+     "quantity": "30",
+     "price": "16.00",
+     "total": "480.00"
+    },
+    {
+     "product": "Raclette Courdavault",
+     "quantity": "10",
+     "price": "44.00",
+     "total": "440.00"
+    },
+    {
+     "product": "Flotemysost",
+     "quantity": "2",
+     "price": "17.20",
+     "total": "34.40"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10304",
+   "lines": [
+    {
+     "product": "Maxilaku",
+     "quantity": "30",
+     "price": "16.00",
+     "total": "480.00"
+    },
+    {
+     "product": "Raclette Courdavault",
+     "quantity": "10",
+     "price": "44.00",
+     "total": "440.00"
+    },
+    {
+     "product": "Flotemysost",
+     "quantity": "2",
+     "price": "17.20",
+     "total": "34.40"
+    }
+   ]
+  },
+  "id": "case_18"
+ },
+ {
+  "verdict": "problem",
+  "problem": "item_not_ordered",
+  "note": "Pavlova: not on the purchase order",
+  "style": 1,
+  "invoice": {
+   "customer": "Lehmanns Marktstand",
+   "date": "2016-08-19",
+   "order": "10284",
+   "total": "2008.00",
+   "lines": [
+    {
+     "product": "Schoggi Schokolade",
+     "quantity": "15",
+     "price": "35.10",
+     "total": "526.50"
+    },
+    {
+     "product": "Gula Malacca",
+     "quantity": "21",
+     "price": "15.50",
+     "total": "325.50"
+    },
+    {
+     "product": "Pavlova",
+     "quantity": "40",
+     "price": "13.90",
+     "total": "556.00"
+    },
+    {
+     "product": "Camembert Pierrot",
+     "quantity": "20",
+     "price": "27.20",
+     "total": "544.00"
+    },
+    {
+     "product": "Laughing Lumberjack Lager",
+     "quantity": "5",
+     "price": "11.20",
+     "total": "56.00"
+    }
+   ],
+   "number": "INV-4205"
+  },
+  "po": {
+   "order": "10284",
+   "lines": [
+    {
+     "product": "Schoggi Schokolade",
+     "quantity": "15",
+     "price": "35.10",
+     "total": "526.50"
+    },
+    {
+     "product": "Gula Malacca",
+     "quantity": "21",
+     "price": "15.50",
+     "total": "325.50"
+    },
+    {
+     "product": "Camembert Pierrot",
+     "quantity": "20",
+     "price": "27.20",
+     "total": "544.00"
+    },
+    {
+     "product": "Laughing Lumberjack Lager",
+     "quantity": "5",
+     "price": "11.20",
+     "total": "56.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10284",
+   "lines": [
+    {
+     "product": "Schoggi Schokolade",
+     "quantity": "15",
+     "price": "35.10",
+     "total": "526.50"
+    },
+    {
+     "product": "Gula Malacca",
+     "quantity": "21",
+     "price": "15.50",
+     "total": "325.50"
+    },
+    {
+     "product": "Camembert Pierrot",
+     "quantity": "20",
+     "price": "27.20",
+     "total": "544.00"
+    },
+    {
+     "product": "Laughing Lumberjack Lager",
+     "quantity": "5",
+     "price": "11.20",
+     "total": "56.00"
+    }
+   ]
+  },
+  "id": "case_19"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches (0.01 rounding difference)",
+  "style": 2,
+  "invoice": {
+   "customer": "Vins et alcools Chevalier",
+   "date": "2016-07-04",
+   "order": "10248",
+   "total": "440.01",
+   "lines": [
+    {
+     "product": "Queso Cabrales",
+     "quantity": "12",
+     "price": "14.00",
+     "total": "168.00"
+    },
+    {
+     "product": "Singaporean Hokkien Fried Mee",
+     "quantity": "10",
+     "price": "9.80",
+     "total": "98.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "5",
+     "price": "34.80",
+     "total": "174.00"
+    }
+   ],
+   "number": "INV-4212"
+  },
+  "po": {
+   "order": "10248",
+   "lines": [
+    {
+     "product": "Queso Cabrales",
+     "quantity": "12",
+     "price": "14.00",
+     "total": "168.00"
+    },
+    {
+     "product": "Singaporean Hokkien Fried Mee",
+     "quantity": "10",
+     "price": "9.80",
+     "total": "98.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "5",
+     "price": "34.80",
+     "total": "174.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10248",
+   "lines": [
+    {
+     "product": "Queso Cabrales",
+     "quantity": "12",
+     "price": "14.00",
+     "total": "168.00"
+    },
+    {
+     "product": "Singaporean Hokkien Fried Mee",
+     "quantity": "10",
+     "price": "9.80",
+     "total": "98.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "5",
+     "price": "34.80",
+     "total": "174.00"
+    }
+   ]
+  },
+  "id": "case_20"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 0,
+  "invoice": {
+   "customer": "QUICK-Stop",
+   "date": "2016-08-21",
+   "order": "10286",
+   "total": "3016.00",
+   "lines": [
+    {
+     "product": "Steeleye Stout",
+     "quantity": "100",
+     "price": "14.40",
+     "total": "1440.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "40",
+     "price": "39.40",
+     "total": "1576.00"
+    }
+   ],
+   "number": "INV-4219"
+  },
+  "po": {
+   "order": "10286",
+   "lines": [
+    {
+     "product": "Steeleye Stout",
+     "quantity": "100",
+     "price": "14.40",
+     "total": "1440.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "40",
+     "price": "39.40",
+     "total": "1576.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10286",
+   "lines": [
+    {
+     "product": "Steeleye Stout",
+     "quantity": "100",
+     "price": "14.40",
+     "total": "1440.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "40",
+     "price": "39.40",
+     "total": "1576.00"
+    }
+   ]
+  },
+  "id": "case_21"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_total",
+  "note": "Lines add up to 349.50, invoice says 449.50",
+  "style": 2,
+  "invoice": {
+   "customer": "Ricardo Adocicados",
+   "date": "2016-09-06",
+   "order": "10299",
+   "total": "449.50",
+   "lines": [
+    {
+     "product": "Teatime Chocolate Biscuits",
+     "quantity": "15",
+     "price": "7.30",
+     "total": "109.50"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "20",
+     "price": "12.00",
+     "total": "240.00"
+    }
+   ],
+   "number": "INV-4226"
+  },
+  "po": {
+   "order": "10299",
+   "lines": [
+    {
+     "product": "Teatime Chocolate Biscuits",
+     "quantity": "15",
+     "price": "7.30",
+     "total": "109.50"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "20",
+     "price": "12.00",
+     "total": "240.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10299",
+   "lines": [
+    {
+     "product": "Teatime Chocolate Biscuits",
+     "quantity": "15",
+     "price": "7.30",
+     "total": "109.50"
+    },
+    {
+     "product": "Outback Lager",
+     "quantity": "20",
+     "price": "12.00",
+     "total": "240.00"
+    }
+   ]
+  },
+  "id": "case_22"
+ },
+ {
+  "verdict": "ask_person",
+  "problem": "unclear",
+  "note": "Purchase order number is missing",
+  "style": 0,
+  "invoice": {
+   "customer": "Tortuga Restaurante",
+   "date": "2016-08-08",
+   "order": null,
+   "total": "420.00",
+   "lines": [
+    {
+     "product": "Ikura",
+     "quantity": "15",
+     "price": "24.80",
+     "total": "372.00"
+    },
+    {
+     "product": "Konbu",
+     "quantity": "10",
+     "price": "4.80",
+     "total": "48.00"
+    }
+   ],
+   "number": "INV-4233"
+  },
+  "po": {
+   "order": "10276",
+   "lines": [
+    {
+     "product": "Ikura",
+     "quantity": "15",
+     "price": "24.80",
+     "total": "372.00"
+    },
+    {
+     "product": "Konbu",
+     "quantity": "10",
+     "price": "4.80",
+     "total": "48.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10276",
+   "lines": [
+    {
+     "product": "Ikura",
+     "quantity": "15",
+     "price": "24.80",
+     "total": "372.00"
+    },
+    {
+     "product": "Konbu",
+     "quantity": "10",
+     "price": "4.80",
+     "total": "48.00"
+    }
+   ]
+  },
+  "id": "case_23"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 2,
+  "invoice": {
+   "customer": "Romero y tomillo",
+   "date": "2016-08-15",
+   "order": "10282",
+   "total": "155.40",
+   "lines": [
+    {
+     "product": "Nord-Ost Matjeshering",
+     "quantity": "6",
+     "price": "20.70",
+     "total": "124.20"
+    },
+    {
+     "product": "Ravioli Angelo",
+     "quantity": "2",
+     "price": "15.60",
+     "total": "31.20"
+    }
+   ],
+   "number": "INV-4240"
+  },
+  "po": {
+   "order": "10282",
+   "lines": [
+    {
+     "product": "Nord-Ost Matjeshering",
+     "quantity": "6",
+     "price": "20.70",
+     "total": "124.20"
+    },
+    {
+     "product": "Ravioli Angelo",
+     "quantity": "2",
+     "price": "15.60",
+     "total": "31.20"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10282",
+   "lines": [
+    {
+     "product": "Nord-Ost Matjeshering",
+     "quantity": "6",
+     "price": "20.70",
+     "total": "124.20"
+    },
+    {
+     "product": "Ravioli Angelo",
+     "quantity": "2",
+     "price": "15.60",
+     "total": "31.20"
+    }
+   ]
+  },
+  "id": "case_24"
+ },
+ {
+  "verdict": "ask_person",
+  "problem": "unclear",
+  "note": "Quantity on line 1 is smudged",
+  "style": 1,
+  "invoice": {
+   "customer": "Hanari Carnes",
+   "date": "2016-07-10",
+   "order": "10253",
+   "total": "1444.80",
+   "lines": [
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": null,
+     "price": "10.00",
+     "total": "200.00"
+    },
+    {
+     "product": "Chartreuse verte",
+     "quantity": "42",
+     "price": "14.40",
+     "total": "604.80"
+    },
+    {
+     "product": "Maxilaku",
+     "quantity": "40",
+     "price": "16.00",
+     "total": "640.00"
+    }
+   ],
+   "number": "INV-4247"
+  },
+  "po": {
+   "order": "10253",
+   "lines": [
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "20",
+     "price": "10.00",
+     "total": "200.00"
+    },
+    {
+     "product": "Chartreuse verte",
+     "quantity": "42",
+     "price": "14.40",
+     "total": "604.80"
+    },
+    {
+     "product": "Maxilaku",
+     "quantity": "40",
+     "price": "16.00",
+     "total": "640.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10253",
+   "lines": [
+    {
+     "product": "Gorgonzola Telino",
+     "quantity": "20",
+     "price": "10.00",
+     "total": "200.00"
+    },
+    {
+     "product": "Chartreuse verte",
+     "quantity": "42",
+     "price": "14.40",
+     "total": "604.80"
+    },
+    {
+     "product": "Maxilaku",
+     "quantity": "40",
+     "price": "16.00",
+     "total": "640.00"
+    }
+   ]
+  },
+  "id": "case_25"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 0,
+  "invoice": {
+   "customer": "Hungry Owl All-Night Grocers",
+   "date": "2016-09-19",
+   "order": "10309",
+   "total": "1762.00",
+   "lines": [
+    {
+     "product": "Chef Anton's Cajun Seasoning",
+     "quantity": "20",
+     "price": "17.60",
+     "total": "352.00"
+    },
+    {
+     "product": "Grandma's Boysenberry Spread",
+     "quantity": "30",
+     "price": "20.00",
+     "total": "600.00"
+    },
+    {
+     "product": "Singaporean Hokkien Fried Mee",
+     "quantity": "2",
+     "price": "11.20",
+     "total": "22.40"
+    },
+    {
+     "product": "Ipoh Coffee",
+     "quantity": "20",
+     "price": "36.80",
+     "total": "736.00"
+    },
+    {
+     "product": "Flotemysost",
+     "quantity": "3",
+     "price": "17.20",
+     "total": "51.60"
+    }
+   ],
+   "number": "INV-4254"
+  },
+  "po": {
+   "order": "10309",
+   "lines": [
+    {
+     "product": "Chef Anton's Cajun Seasoning",
+     "quantity": "20",
+     "price": "17.60",
+     "total": "352.00"
+    },
+    {
+     "product": "Grandma's Boysenberry Spread",
+     "quantity": "30",
+     "price": "20.00",
+     "total": "600.00"
+    },
+    {
+     "product": "Singaporean Hokkien Fried Mee",
+     "quantity": "2",
+     "price": "11.20",
+     "total": "22.40"
+    },
+    {
+     "product": "Ipoh Coffee",
+     "quantity": "20",
+     "price": "36.80",
+     "total": "736.00"
+    },
+    {
+     "product": "Flotemysost",
+     "quantity": "3",
+     "price": "17.20",
+     "total": "51.60"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10309",
+   "lines": [
+    {
+     "product": "Chef Anton's Cajun Seasoning",
+     "quantity": "20",
+     "price": "17.60",
+     "total": "352.00"
+    },
+    {
+     "product": "Grandma's Boysenberry Spread",
+     "quantity": "30",
+     "price": "20.00",
+     "total": "600.00"
+    },
+    {
+     "product": "Singaporean Hokkien Fried Mee",
+     "quantity": "2",
+     "price": "11.20",
+     "total": "22.40"
+    },
+    {
+     "product": "Ipoh Coffee",
+     "quantity": "20",
+     "price": "36.80",
+     "total": "736.00"
+    },
+    {
+     "product": "Flotemysost",
+     "quantity": "3",
+     "price": "17.20",
+     "total": "51.60"
+    }
+   ]
+  },
+  "id": "case_26"
+ },
+ {
+  "verdict": "problem",
+  "problem": "item_not_ordered",
+  "note": "Sasquatch Ale: not on the purchase order",
+  "style": 0,
+  "invoice": {
+   "customer": "The Big Cheese",
+   "date": "2016-09-20",
+   "order": "10310",
+   "total": "560.00",
+   "lines": [
+    {
+     "product": "Pavlova",
+     "quantity": "10",
+     "price": "13.90",
+     "total": "139.00"
+    },
+    {
+     "product": "Sasquatch Ale",
+     "quantity": "20",
+     "price": "11.20",
+     "total": "224.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "5",
+     "price": "39.40",
+     "total": "197.00"
+    }
+   ],
+   "number": "INV-4261"
+  },
+  "po": {
+   "order": "10310",
+   "lines": [
+    {
+     "product": "Pavlova",
+     "quantity": "10",
+     "price": "13.90",
+     "total": "139.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "5",
+     "price": "39.40",
+     "total": "197.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10310",
+   "lines": [
+    {
+     "product": "Pavlova",
+     "quantity": "10",
+     "price": "13.90",
+     "total": "139.00"
+    },
+    {
+     "product": "Tarte au sucre",
+     "quantity": "5",
+     "price": "39.40",
+     "total": "197.00"
+    }
+   ]
+  },
+  "id": "case_27"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches (lines are in a different order)",
+  "style": 0,
+  "invoice": {
+   "customer": "White Clover Markets",
+   "date": "2016-07-31",
+   "order": "10269",
+   "total": "676.00",
+   "lines": [
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "20",
+     "price": "27.80",
+     "total": "556.00"
+    },
+    {
+     "product": "Geitost",
+     "quantity": "60",
+     "price": "2.00",
+     "total": "120.00"
+    }
+   ],
+   "number": "INV-4268"
+  },
+  "po": {
+   "order": "10269",
+   "lines": [
+    {
+     "product": "Geitost",
+     "quantity": "60",
+     "price": "2.00",
+     "total": "120.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "20",
+     "price": "27.80",
+     "total": "556.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10269",
+   "lines": [
+    {
+     "product": "Geitost",
+     "quantity": "60",
+     "price": "2.00",
+     "total": "120.00"
+    },
+    {
+     "product": "Mozzarella di Giovanni",
+     "quantity": "20",
+     "price": "27.80",
+     "total": "556.00"
+    }
+   ]
+  },
+  "id": "case_28"
+ },
+ {
+  "verdict": "problem",
+  "problem": "wrong_price",
+  "note": "Gnocchi di nonna Alice: ordered at 30.40, billed at 31.92",
+  "style": 2,
+  "invoice": {
+   "customer": "Die Wandernde Kuh",
+   "date": "2016-09-09",
+   "order": "10301",
+   "total": "785.40",
+   "lines": [
+    {
+     "product": "Boston Crab Meat",
+     "quantity": "10",
+     "price": "14.70",
+     "total": "147.00"
+    },
+    {
+     "product": "Gnocchi di nonna Alice",
+     "quantity": "20",
+     "price": "31.92",
+     "total": "638.40"
+    }
+   ],
+   "number": "INV-4275"
+  },
+  "po": {
+   "order": "10301",
+   "lines": [
+    {
+     "product": "Boston Crab Meat",
+     "quantity": "10",
+     "price": "14.70",
+     "total": "147.00"
+    },
+    {
+     "product": "Gnocchi di nonna Alice",
+     "quantity": "20",
+     "price": "30.40",
+     "total": "608.00"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10301",
+   "lines": [
+    {
+     "product": "Boston Crab Meat",
+     "quantity": "10",
+     "price": "14.70",
+     "total": "147.00"
+    },
+    {
+     "product": "Gnocchi di nonna Alice",
+     "quantity": "20",
+     "price": "30.40",
+     "total": "608.00"
+    }
+   ]
+  },
+  "id": "case_29"
+ },
+ {
+  "verdict": "approve",
+  "problem": null,
+  "note": "Everything matches",
+  "style": 1,
+  "invoice": {
+   "customer": "QUICK-Stop",
+   "date": "2016-09-24",
+   "order": "10313",
+   "total": "182.40",
+   "lines": [
+    {
+     "product": "Inlagd Sill",
+     "quantity": "12",
+     "price": "15.20",
+     "total": "182.40"
+    }
+   ],
+   "number": "INV-4282"
+  },
+  "po": {
+   "order": "10313",
+   "lines": [
+    {
+     "product": "Inlagd Sill",
+     "quantity": "12",
+     "price": "15.20",
+     "total": "182.40"
+    }
+   ]
+  },
+  "shipping": {
+   "order": "10313",
+   "lines": [
+    {
+     "product": "Inlagd Sill",
+     "quantity": "12",
+     "price": "15.20",
+     "total": "182.40"
+    }
+   ]
+  },
+  "id": "case_30"
+ }
+]

@@ -2,7 +2,7 @@
 
 Checks a supplier invoice against its purchase order and shipping order, then says **approve**, **problem found** (and why), or **ask a person**.
 
-> Personal project. Status: planning, nothing built yet. It uses only public sample data about a fictional company.
+> Personal project. Status: test set and comparison rules are ready. The AI reading step is not built yet, so there are no AI results. It uses only public sample data about a fictional company.
 
 ## The problem
 
@@ -31,9 +31,26 @@ It only recommends. It never pays or approves anything by itself.
 
 ## How it is tested
 
-- 30 document sets: 15 left as they are, 15 with a mistake added on purpose. The right answers are written down first.
-- Reported results: mistakes caught, good invoices wrongly flagged, and cases sent to a person.
-- The failures are published too.
+30 cases, each with an invoice, a purchase order and a shipping order. The right answers are in `data/answers.json`.
+
+| Right answer | Cases | What is in them |
+|---|---|---|
+| Approve | 12 | Includes harmless differences: lines in another order, 0.01 rounding |
+| Problem found | 15 | 3 each: wrong quantity, wrong price, item not ordered, wrong total, repeated invoice |
+| Ask a person | 3 | Missing order number, smudged quantity, missing total |
+
+The invoices come in three styles, one of them a crooked scan with no selectable text. Every kind of mistake appears in every style.
+
+What will be reported once the AI step exists:
+
+- Accuracy for each field, not only for each document.
+- Values the AI **missed**, counted separately from values it **made up**.
+- Mistakes caught, good invoices wrongly flagged, and cases sent to a person.
+- The failures.
+
+`python test_set.py` checks that the answers, PDFs and rules agree. It passes 30 of 30, but that only shows the test is consistent. It is **not** an AI accuracy score.
+
+To rebuild the test set: `pip install -r requirements.txt`, then `python make_test_set.py`.
 
 ## Public sources
 
@@ -43,7 +60,9 @@ It only recommends. It never pays or approves anything by itself.
 | [BPI Challenge 2019](https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1) by B.F. van Dongen | How real companies match orders, receipts and invoices | CC BY 4.0 |
 | [MyInvois SDK](https://sdk.myinvois.hasil.gov.my/documents/invoice-v1-0/) by LHDN | Later: support for Malaysian e-invoice fields | Official public documentation; check terms before copying samples |
 
-**Known limits:** Northwind is a fictional company, its documents are clean and all share one layout, and a shipping order shows what was sent, not what arrived. Results here will look better than on messy real invoices.
+**What was changed:** the invoices were redrawn from the Northwind data in three new styles, with new invoice numbers and the mistakes above. Purchase orders and shipping orders are unmodified copies. The Apache licence is in `data/LICENSE`.
+
+**Known limits:** 30 cases is a small test. Northwind is a fictional company, orders with broken accented letters were left out, and a shipping order shows what was sent, not what arrived. A second invoice for the same order and total is treated as a repeat, so part-deliveries are not handled. Expect lower results on messy real invoices.
 
 ## Demo
 
@@ -51,8 +70,8 @@ The public page shows saved results, so visitors never need or use an API key. K
 
 ## Build order
 
-1. Download 30 document sets, add the mistakes and write the answer list.
-2. Write and test the comparison rules.
+1. ~~Download the documents, add the mistakes and write the answer list.~~ Done
+2. ~~Write and test the comparison rules.~~ Done
 3. Add AI reading and measure it against the answer list.
 4. Build the review page from saved results and put it online.
 5. Add results, a short video and what went wrong to this page.
