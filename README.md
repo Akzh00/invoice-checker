@@ -53,7 +53,7 @@ It asks a person when a number is missing or can't be read, when the order lists
 ```
 python -m unittest                      awkward cases: "ten", "$1,720.00", extra spaces, missing papers
 pip install -r requirements.txt
-python test_set.py                      30 full cases, each with three PDFs and a known right answer
+python check_cases.py                    30 full cases, each with three PDFs and a known right answer
 ```
 
 The 30 cases are 12 good invoices, 15 with a planted mistake and 3 with something unreadable. The rules get all 30 right. I made these cases myself, so this shows the rules do what they should, not how they would do on real invoices.
@@ -71,7 +71,7 @@ The 30 cases are 12 good invoices, 15 with a planted mistake and 3 with somethin
 |---|---|
 | `rules.py` | The checker |
 | `test_rules.py` | Tests for awkward cases |
-| `test_set.py` | Checks all 30 cases |
+| `check_cases.py` | Checks all 30 cases |
 | `make_test_set.py` | Builds the 30 cases from the public data |
 
 ## Data

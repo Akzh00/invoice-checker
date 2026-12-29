@@ -1,4 +1,4 @@
-"""Check the answer list, the PDFs and the rules agree. Run: python test_set.py"""
+"""Check the answer list, the PDFs and the rules agree. Run: python check_cases.py"""
 import json
 from collections import Counter
 from pathlib import Path
@@ -28,4 +28,4 @@ for c in cases:
             values += [inv["number"], inv["total"]] + [l[k] for l in inv["lines"] for k in ("price", "total")]
         for v in values:
             assert v is None or v in words, (c["id"], kind, v)
-print("30 cases agree; styles:", dict(Counter((c["verdict"], c["style"]) for c in cases)))
+print("30 cases agree")
