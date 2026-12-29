@@ -1,82 +1,79 @@
 # Invoice checker
 
-Checks a supplier invoice against its purchase order and shipping order, then says **approve**, **problem found** (and why), or **ask a person**.
+Checks a supplier's invoice against what was ordered and what was sent, then says **pay it**, **don't pay yet** (and why), or **ask a person**.
 
-> Personal project. Status: test set and comparison rules are ready. The AI reading step is not built yet, so there are no AI results. It uses only public sample data about a fictional company.
+```
+> python rules.py examples/overcharge.json
+Don't pay yet:
+ - Coffee beans: billed 30, only 20 ordered
+```
+
+It is a small personal project. It uses public sample data about a made-up company.
 
 ## The problem
 
-Before paying an invoice, someone compares three documents by hand: what was ordered, what was shipped and what was billed. It is slow, and small differences are easy to miss.
+Before paying an invoice, someone compares three documents by hand: the purchase order, the shipping order and the invoice. It is slow, and small differences are easy to miss.
 
-## How it works
+## Try it
 
-1. **AI reads** the three PDFs and returns the same fields from each: order number, products, quantities, prices.
-2. **Fixed rules compare them.** Plain code does the maths, not AI, so the result is the same every time.
-3. **The result is one of three:**
-   - Approve: everything matches.
-   - Problem found: for example, "billed for 12, only 10 shipped".
-   - Ask a person: a field is missing or unclear.
+You need Python 3.10 or newer and nothing else.
 
-It only recommends. It never pays or approves anything by itself.
+```
+python rules.py examples/all_good.json
+python rules.py examples/overcharge.json
+python rules.py examples/smudged.json
+python rules.py examples/sent_twice.json
+```
 
-## What it checks in version 1
+To check your own, copy one of those files and change the numbers. To catch repeats, list the invoices you already have under `seen`, as in `sent_twice.json`.
 
-| Check | Example problem |
+## What it checks
+
+| Check | Example |
 |---|---|
-| Quantity billed against quantity shipped | Billed 12, shipped 10 |
+| Quantity billed against quantity sent | Billed 12, sent 10 |
+| Quantity billed against quantity ordered | 30 were sent and billed, but only 20 ordered |
 | Price billed against price ordered | Ordered at 14.00, billed at 14.90 |
-| Products billed against products ordered | An item nobody ordered |
+| Items billed against items ordered | An item nobody ordered |
 | Line totals and invoice total | Lines add up to 440, invoice says 460 |
-| Repeated invoice | Same invoice sent twice |
+| Repeated invoice | The same bill sent twice, compared with the ones you list as already received |
 
-## How it is tested
+It asks a person when a number is missing or can't be read, when the order lists two prices for one item, or when the order was already billed for a different amount.
 
-30 cases, each with an invoice, a purchase order and a shipping order. The right answers are in `data/answers.json`.
+## Why it works this way
 
-| Right answer | Cases | What is in them |
-|---|---|---|
-| Approve | 12 | Includes harmless differences: lines in another order, 0.01 rounding |
-| Problem found | 15 | 3 each: wrong quantity, wrong price, item not ordered, wrong total, repeated invoice |
-| Ask a person | 3 | Missing order number, smudged quantity, missing total |
+- **No AI.** Comparing numbers needs the same answer every time, and a reason you can check. Plain rules do that.
+- **Three answers, not two.** With money, "I'm not sure" is a better answer than a guess.
+- **Exact decimals.** Normal computer fractions make small errors with money (`0.1 + 0.2` is not exactly `0.3`), so it uses Python's `Decimal`.
+- **0.01 of rounding is allowed,** because real invoices round.
+- **It only recommends.** It never pays anything.
 
-The invoices come in three styles, one of them a crooked scan with no selectable text. Every kind of mistake appears in every style.
+## Tests
 
-What will be reported once the AI step exists:
+```
+python -m unittest                      awkward cases: "ten", "$1,720.00", extra spaces, missing papers
+pip install -r requirements.txt
+python test_set.py                      30 full cases, each with three PDFs and a known right answer
+```
 
-- Accuracy for each field, not only for each document.
-- Values the AI **missed**, counted separately from values it **made up**.
-- Mistakes caught, good invoices wrongly flagged, and cases sent to a person.
-- The failures.
+The 30 cases are 12 good invoices, 15 with a planted mistake and 3 with something unreadable. The rules get all 30 right. I made these cases myself, so this shows the rules do what they should, not how they would do on real invoices.
 
-`python test_set.py` checks that the answers, PDFs and rules agree. It passes 30 of 30, but that only shows the test is consistent. It is **not** an AI accuracy score.
+## What it doesn't do
 
-To rebuild the test set: `pip install -r requirements.txt`, then `python make_test_set.py`.
+- **It doesn't read PDFs or scans.** It works on invoices already entered as data. The PDFs in `data/test` show what each case looks like on paper, and `data/answers.json` holds the same cases as data.
+- **Part deliveries.** It doesn't add up several invoices for one order. It sends the later ones to a person.
+- **Items sent but not billed** are not pointed out.
+- **Tax, discounts, delivery charges and other currencies** are not handled.
 
-## Public sources
+## Files
 
-| Source | Used for | Licence |
-|---|---|---|
-| Northwind [invoices](https://huggingface.co/datasets/AyoubChLin/northwind_invocies), [purchase orders](https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders), [shipping orders](https://huggingface.co/datasets/AyoubChLin/northwind_Shipping_orders) by Ayoub Cherguelaine and Faycal Boubekri | The documents. 809 orders have all three | Apache 2.0 |
-| [BPI Challenge 2019](https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1) by B.F. van Dongen | How real companies match orders, receipts and invoices | CC BY 4.0 |
-| [MyInvois SDK](https://sdk.myinvois.hasil.gov.my/documents/invoice-v1-0/) by LHDN | Later: support for Malaysian e-invoice fields | Official public documentation; check terms before copying samples |
+| File | What it is |
+|---|---|
+| `rules.py` | The checker |
+| `test_rules.py` | Tests for awkward cases |
+| `test_set.py` | Checks all 30 cases |
+| `make_test_set.py` | Builds the 30 cases from the public data |
 
-**What was changed:** the invoices were redrawn from the Northwind data in three new styles, with new invoice numbers and the mistakes above. Purchase orders and shipping orders are unmodified copies. The Apache licence is in `data/LICENSE`.
+## Data
 
-**Known limits:** 30 cases is a small test. Northwind is a fictional company, orders with broken accented letters were left out, and a shipping order shows what was sent, not what arrived. A second invoice for the same order and total is treated as a repeat, so part-deliveries are not handled. Expect lower results on messy real invoices.
-
-## Demo
-
-The public page shows saved results, so visitors never need or use an API key. Keys stay in `.env`, which git ignores.
-
-## Build order
-
-1. ~~Download the documents, add the mistakes and write the answer list.~~ Done
-2. ~~Write and test the comparison rules.~~ Done
-3. Add AI reading and measure it against the answer list.
-4. Build the review page from saved results and put it online.
-5. Add results, a short video and what went wrong to this page.
-
-## Ground rules
-
-- Public or made-up information only. No employer code, documents, rules, screenshots or numbers.
-- Lives only on the personal GitHub account, never in a company organisation.
+The documents come from the public Northwind [invoices](https://huggingface.co/datasets/AyoubChLin/northwind_invocies), [purchase orders](https://huggingface.co/datasets/AyoubChLin/northwind_PurchaseOrders) and [shipping orders](https://huggingface.co/datasets/AyoubChLin/northwind_Shipping_orders) by Ayoub Cherguelaine and Faycal Boubekri, under Apache 2.0 (see `data/LICENSE`). I redrew the invoices in three styles, gave them new numbers and added the mistakes. The purchase orders and shipping orders are unchanged.

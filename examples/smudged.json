@@ -1,0 +1,55 @@
+{
+ "invoice": {
+  "number": "INV-1",
+  "order": "10274",
+  "total": "538.60",
+  "lines": [
+   {
+    "product": "Coffee beans",
+    "quantity": null,
+    "price": "17.20",
+    "total": "344.00"
+   },
+   {
+    "product": "Paper cups",
+    "quantity": "7",
+    "price": "27.80",
+    "total": "194.60"
+   }
+  ]
+ },
+ "po": {
+  "order": "10274",
+  "lines": [
+   {
+    "product": "Coffee beans",
+    "quantity": "20",
+    "price": "17.20",
+    "total": "344.00"
+   },
+   {
+    "product": "Paper cups",
+    "quantity": "7",
+    "price": "27.80",
+    "total": "194.60"
+   }
+  ]
+ },
+ "shipping": {
+  "order": "10274",
+  "lines": [
+   {
+    "product": "Coffee beans",
+    "quantity": "20",
+    "price": "17.20",
+    "total": "344.00"
+   },
+   {
+    "product": "Paper cups",
+    "quantity": "7",
+    "price": "27.80",
+    "total": "194.60"
+   }
+  ]
+ }
+}
